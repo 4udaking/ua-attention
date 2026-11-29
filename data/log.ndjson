@@ -1632,3 +1632,6 @@
 {"ts": "2026-11-29T00:47:43+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 0, "not_yet": [], "range": "2026-11-14..2026-11-27"}
 {"ts": "2026-11-29T00:56:46+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 15, "left": 0}
 {"ts": "2026-11-29T00:59:32+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 5, "left": 0}
+{"ts": "2026-11-29T05:41:48+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 2, "not_yet": [], "range": "2026-11-15..2026-11-28"}
+{"ts": "2026-11-29T05:41:49+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 0, "left": 0}
+{"ts": "2026-11-29T05:41:49+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 0, "left": 0}
