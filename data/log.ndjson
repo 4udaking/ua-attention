@@ -1787,3 +1787,6 @@
 {"ts": "2026-12-08T02:32:57+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 0, "not_yet": ["uk:2026-12-07", "country_UA:2026-12-07"], "range": "2026-11-24..2026-12-07"}
 {"ts": "2026-12-08T02:43:28+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 15, "left": 0}
 {"ts": "2026-12-08T02:46:18+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 5, "left": 0}
+{"ts": "2026-12-08T07:40:35+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 2, "not_yet": [], "range": "2026-11-24..2026-12-07"}
+{"ts": "2026-12-08T07:40:36+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 0, "left": 0}
+{"ts": "2026-12-08T07:40:36+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 0, "left": 0}
