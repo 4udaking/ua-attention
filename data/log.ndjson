@@ -1928,3 +1928,6 @@
 {"ts": "2026-12-16T03:11:05+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 0, "not_yet": ["uk:2026-12-15", "country_UA:2026-12-15"], "range": "2026-12-02..2026-12-15"}
 {"ts": "2026-12-16T03:20:02+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 15, "left": 0}
 {"ts": "2026-12-16T03:22:54+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 5, "left": 0}
+{"ts": "2026-12-16T07:02:57+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 2, "not_yet": [], "range": "2026-12-02..2026-12-15"}
+{"ts": "2026-12-16T07:02:57+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 0, "left": 0}
+{"ts": "2026-12-16T07:02:57+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 0, "left": 0}
