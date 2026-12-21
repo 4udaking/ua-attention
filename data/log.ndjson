@@ -2024,3 +2024,6 @@
 {"ts": "2026-12-20T22:34:24+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 0, "not_yet": [], "range": "2026-12-06..2026-12-19"}
 {"ts": "2026-12-20T22:34:25+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 0, "left": 0}
 {"ts": "2026-12-20T22:34:25+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 0, "left": 0}
+{"ts": "2026-12-21T03:59:27+02:00", "runner": "actions", "layer": "wiki", "status": "ok", "fetched": 0, "not_yet": ["uk:2026-12-20", "country_UA:2026-12-20"], "range": "2026-12-07..2026-12-20"}
+{"ts": "2026-12-21T04:08:06+02:00", "runner": "actions", "layer": "explore_top", "status": "ok", "fetched": 15, "left": 0}
+{"ts": "2026-12-21T04:11:05+02:00", "runner": "actions", "layer": "panel", "status": "ok", "fetched": 5, "left": 0}
